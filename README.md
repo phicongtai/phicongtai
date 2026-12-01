@@ -1,26 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=Phi%20Cong%20Tai&fontSize=42&fontColor=ffffff&desc=Information%20Technology%20Student&descSize=18&descAlignY=70&descAlign=50" alt="Phi Cong Tai Banner">
+  <img src="about-education.svg" alt="Phi Cong Tai - ASCII Monochrome Profile" width="860">
 </div>
 
-## About / Education
+## // tech-stack
 
 <div align="center">
-  <img src="about-education.svg" alt="About Phi Cong Tai - Education" width="800">
+  <img src="tech-stack.svg" alt="Phi Cong Tai - Tech Stack" width="860">
 </div>
 
-## Tech Stack
-
-<div align="center">
-
-| Category | Technologies |
-| :---: | :--- |
-| **Languages** | <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=c%2B%2B&logoColor=white&color=000000" alt="C++"> <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white&color=000000" alt="Java"> |
-| **Database** | <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white&color=000000" alt="MySQL"> |
-| **Tools & Environment** | <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white&color=000000" alt="Linux"> <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white&color=000000" alt="Git"> <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white&color=000000" alt="VS Code"> |
-
-</div>
-
-## LeetCode
+## // leetcode
 
 <div align="center">
   <a href="https://leetcode.com/u/phicongtai/">
@@ -28,19 +16,21 @@
   </a>
   <br><br>
   <a href="https://leetcode.com/u/phicongtai/">
-    <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white&color=000000" alt="LeetCode Profile">
+    <img src="https://img.shields.io/badge/LEETCODE-000000?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Profile">
   </a>
   <br><br>
   <em>Stats update automatically in real time from LeetCode.</em>
 </div>
 
-## Contact
+## // contact
 
 <div align="center">
   <a href="mailto:phicongtai207@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white&color=000000" alt="Gmail">
+    <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
-  <a href="https://github.com/phicongtai/phicongtai">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white&color=000000" alt="GitHub Profile">
+  <a href="https://github.com/phicongtai">
+    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
   </a>
+  <br><br>
+  <sub><code>phicongtai@sgu:~$ echo "open to backend, devops &amp; ml"</code></sub>
 </div>

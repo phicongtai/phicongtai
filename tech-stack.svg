@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 192" width="860" height="192" fill="none">
+  <defs>
+    <style>
+      @keyframes frameBreath {
+        0%, 100% {
+          stroke-opacity: 0.45;
+        }
+        50% {
+          stroke-opacity: 0.95;
+        }
+      }
+
+      @keyframes pillPulse {
+        0%, 100% {
+          stroke-opacity: 0.45;
+        }
+        50% {
+          stroke-opacity: 0.95;
+        }
+      }
+
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+      }
+
+      .card-frame {
+        animation: frameBreath 3.8s ease-in-out infinite;
+      }
+
+      .pill-1 { animation: pillPulse 3.2s ease-in-out 0s infinite; }
+      .pill-2 { animation: pillPulse 3.2s ease-in-out 0.35s infinite; }
+      .pill-3 { animation: pillPulse 3.2s ease-in-out 0.7s infinite; }
+      .pill-4 { animation: pillPulse 3.2s ease-in-out 1.05s infinite; }
+      .pill-5 { animation: pillPulse 3.2s ease-in-out 1.4s infinite; }
+      .pill-6 { animation: pillPulse 3.2s ease-in-out 1.75s infinite; }
+    </style>
+
+    <clipPath id="stackClip">
+      <rect x="2" y="35" width="856" height="155" rx="10" />
+    </clipPath>
+
+    <linearGradient id="stackShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card (Pure B&W) -->
+  <rect x="1" y="1" width="858" height="190" rx="12" fill="#000000" stroke="#ffffff" stroke-width="1.2" class="card-frame" />
+
+  <!-- Header Bar -->
+  <text x="24" y="22" class="mono" font-size="11.5" font-weight="600" fill="#ffffff">$ ls -la ./tech-stack</text>
+  <text x="836" y="22" text-anchor="end" class="mono" font-size="11" fill="#a3a3a3">[ 3 CATEGORIES · 6 TOOLS ]</text>
+  <line x1="1" y1="34" x2="859" y2="34" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" />
+
+  <!-- TUI Table Grid Dividers -->
+  <line x1="248" y1="34" x2="248" y2="191" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1" />
+  <line x1="1" y1="86" x2="859" y2="86" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" />
+  <line x1="1" y1="138" x2="859" y2="138" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" />
+
+  <!-- Row 1: Languages -->
+  <text x="24" y="64" class="mono" font-size="11.5" font-weight="600" fill="#e5e5e5" letter-spacing="0.6">LANGUAGES</text>
+  <g class="mono" font-size="11.5" font-weight="600">
+    <rect x="272" y="47" width="80" height="26" rx="5" fill="#000000" stroke="#ffffff" stroke-width="1" class="pill-1" />
+    <text x="312" y="64" text-anchor="middle" fill="#ffffff">[ C++ ]</text>
+
+    <rect x="364" y="47" width="86" height="26" rx="5" fill="#000000" stroke="#ffffff" stroke-width="1" class="pill-2" />
+    <text x="407" y="64" text-anchor="middle" fill="#ffffff">[ Java ]</text>
+  </g>
+
+  <!-- Row 2: Database -->
+  <text x="24" y="116" class="mono" font-size="11.5" font-weight="600" fill="#e5e5e5" letter-spacing="0.6">DATABASE</text>
+  <g class="mono" font-size="11.5" font-weight="600">
+    <rect x="272" y="99" width="94" height="26" rx="5" fill="#000000" stroke="#ffffff" stroke-width="1" class="pill-3" />
+    <text x="319" y="116" text-anchor="middle" fill="#ffffff">[ MySQL ]</text>
+  </g>
+
+  <!-- Row 3: Tools & Environment -->
+  <text x="24" y="168" class="mono" font-size="11.5" font-weight="600" fill="#e5e5e5" letter-spacing="0.6">TOOLS &amp; ENVIRONMENT</text>
+  <g class="mono" font-size="11.5" font-weight="600">
+    <rect x="272" y="151" width="94" height="26" rx="5" fill="#000000" stroke="#ffffff" stroke-width="1" class="pill-4" />
+    <text x="319" y="168" text-anchor="middle" fill="#ffffff">[ Linux ]</text>
+
+    <rect x="378" y="151" width="80" height="26" rx="5" fill="#000000" stroke="#ffffff" stroke-width="1" class="pill-5" />
+    <text x="418" y="168" text-anchor="middle" fill="#ffffff">[ Git ]</text>
+
+    <rect x="470" y="151" width="108" height="26" rx="5" fill="#000000" stroke="#ffffff" stroke-width="1" class="pill-6" />
+    <text x="524" y="168" text-anchor="middle" fill="#ffffff">[ VS Code ]</text>
+  </g>
+
+  <!-- Subtle Diagonal Monochrome Shimmer -->
+  <g clip-path="url(#stackClip)">
+    <g transform="translate(-260 0)">
+      <rect x="0" y="20" width="180" height="200" fill="url(#stackShimmer)" transform="skewX(-18)" />
+      <animateTransform attributeName="transform" type="translate" from="-260 0" to="920 0" dur="4.6s" repeatCount="indefinite" />
+    </g>
+  </g>
+</svg>
