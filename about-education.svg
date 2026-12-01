@@ -97,33 +97,27 @@
   <line x1="1" y1="38" x2="859" y2="38" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" />
 
   <!-- Command Prompt -->
-  <text x="24" y="63" class="mono" font-size="12" xml:space="preserve"><tspan fill="#a3a3a3">phicongtai@sgu:~$</tspan><tspan fill="#ffffff" font-weight="700"> neofetch --profile</tspan></text>
-  <rect x="294" y="51" width="7.5" height="14" fill="#ffffff" class="cursor-blink" />
+  <text x="24" y="63" class="mono" font-size="12" xml:space="preserve"><tspan fill="#a3a3a3">phicongtai@sgu:~$</tspan><tspan fill="#ffffff" font-weight="700"> neofetch --profile</tspan><tspan fill="#ffffff" class="cursor-blink"> █</tspan></text>
 
   <!-- Left Column: Linux / Server ASCII Art Panel -->
   <rect x="24" y="80" width="276" height="296" rx="8" fill="#000000" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1" />
 
-  <g class="mono" font-size="11.5" fill="#ffffff">
-    <text x="65" y="106" xml:space="preserve">┌──────────────────────────┐</text>
-    <text x="65" y="123" xml:space="preserve">│ $ systemctl status tai   │</text>
-    <text x="65" y="140" xml:space="preserve">├──────────────────────────┤</text>
-    <text x="65" y="157" xml:space="preserve">│   ┌──────────────────┐   │</text>
-    <text x="65" y="174" xml:space="preserve">│   │ [ ] API_GATEWAY  │   │</text>
-    <text x="65" y="191" xml:space="preserve">│   ├──────────────────┤   │</text>
-    <text x="65" y="208" xml:space="preserve">│   │ [ ] LINUX_KERNEL │   │</text>
-    <text x="65" y="225" xml:space="preserve">│   ├──────────────────┤   │</text>
-    <text x="65" y="242" xml:space="preserve">│   │ [ ] MYSQL_ENGINE │   │</text>
-    <text x="65" y="259" xml:space="preserve">│   └──────────────────┘   │</text>
-    <text x="65" y="276" xml:space="preserve">│      │     │      │      │</text>
-    <text x="65" y="293" xml:space="preserve">│   [DEV]  [OPS]   [ML]    │</text>
-    <text x="65" y="310" xml:space="preserve">│   root@sgu:~# uptime     │</text>
-    <text x="65" y="327" xml:space="preserve">└──────────────────────────┘</text>
+  <g class="mono" font-size="11.5" fill="#ffffff" text-anchor="middle">
+    <text x="162" y="106" xml:space="preserve">┌──────────────────────────┐</text>
+    <text x="162" y="123" xml:space="preserve">│ $ systemctl status tai   │</text>
+    <text x="162" y="140" xml:space="preserve">├──────────────────────────┤</text>
+    <text x="162" y="157" xml:space="preserve">│   ┌──────────────────┐   │</text>
+    <text x="162" y="174" xml:space="preserve">│   │ [<tspan class="node-dot-1" font-weight="700">*</tspan>] API_GATEWAY  │   │</text>
+    <text x="162" y="191" xml:space="preserve">│   ├──────────────────┤   │</text>
+    <text x="162" y="208" xml:space="preserve">│   │ [<tspan class="node-dot-2" font-weight="700">*</tspan>] LINUX_KERNEL │   │</text>
+    <text x="162" y="225" xml:space="preserve">│   ├──────────────────┤   │</text>
+    <text x="162" y="242" xml:space="preserve">│   │ [<tspan class="node-dot-3" font-weight="700">*</tspan>] MYSQL_ENGINE │   │</text>
+    <text x="162" y="259" xml:space="preserve">│   └──────────────────┘   │</text>
+    <text x="162" y="276" xml:space="preserve">│      │     │      │      │</text>
+    <text x="162" y="293" xml:space="preserve">│   [DEV]  [OPS]   [ML]    │</text>
+    <text x="162" y="310" xml:space="preserve">│   root@sgu:~# uptime     │</text>
+    <text x="162" y="327" xml:space="preserve">└──────────────────────────┘</text>
   </g>
-
-  <!-- Pulsing Server Status Dots Centered Inside [ ] -->
-  <circle cx="117" cy="170" r="2.6" fill="#ffffff" class="node-dot-1" />
-  <circle cx="117" cy="204" r="2.6" fill="#ffffff" class="node-dot-2" />
-  <circle cx="117" cy="238" r="2.6" fill="#ffffff" class="node-dot-3" />
 
   <text x="162" y="357" text-anchor="middle" class="mono" font-size="10.5" fill="#a3a3a3" letter-spacing="1.2">// BACKEND · DEVOPS · LINUX</text>
 
@@ -143,17 +137,10 @@
 
   <!-- Key : Value Rows -->
   <g class="mono" font-size="11.5">
-    <text x="324" y="158" fill="#a3a3a3" xml:space="preserve">UNIV   │</text>
-    <text x="398" y="158" fill="#ffffff" font-weight="600">Saigon University (SGU)</text>
-
-    <text x="324" y="178" fill="#a3a3a3" xml:space="preserve">MAJOR  │</text>
-    <text x="398" y="178" fill="#ffffff" font-weight="600" font-size="11.2">Information Technology – High-Quality Program (Honors/CLC)</text>
-
-    <text x="324" y="198" fill="#a3a3a3" xml:space="preserve">COHORT │</text>
-    <text x="398" y="198" fill="#ffffff">2025 – 2030</text>
-
-    <text x="324" y="218" fill="#a3a3a3" xml:space="preserve">TRACK  │</text>
-    <text x="398" y="218" fill="#e5e5e5">HONORS / CLC TRACK</text>
+    <text x="324" y="158" xml:space="preserve"><tspan fill="#a3a3a3">UNIV   │ </tspan><tspan fill="#ffffff" font-weight="600">Saigon University (SGU)</tspan></text>
+    <text x="324" y="178" xml:space="preserve"><tspan fill="#a3a3a3">MAJOR  │ </tspan><tspan fill="#ffffff" font-weight="600" font-size="11.1">Information Technology – High-Quality Program (Honors/CLC)</tspan></text>
+    <text x="324" y="198" xml:space="preserve"><tspan fill="#a3a3a3">COHORT │ </tspan><tspan fill="#ffffff">2025 – 2030</tspan></text>
+    <text x="324" y="218" xml:space="preserve"><tspan fill="#a3a3a3">TRACK  │ </tspan><tspan fill="#e5e5e5">HONORS / CLC TRACK</tspan></text>
   </g>
 
   <!-- ASCII GPA Meter Box -->
@@ -161,8 +148,7 @@
   <text x="340" y="250" class="mono" font-size="10.5" fill="#a3a3a3" letter-spacing="1.2">CURRENT GPA</text>
   <text x="820" y="250" text-anchor="end" class="mono" font-size="10.5" fill="#a3a3a3" letter-spacing="1">SCALE: 4.0</text>
 
-  <text x="340" y="278" class="mono" font-size="24" font-weight="700" fill="#ffffff">3.21</text>
-  <text x="404" y="278" class="mono" font-size="12.5" fill="#a3a3a3">/ 4.0</text>
+  <text x="340" y="278" class="mono" xml:space="preserve"><tspan font-size="24" font-weight="700" fill="#ffffff">3.21</tspan><tspan font-size="12.5" fill="#a3a3a3"> / 4.0</tspan></text>
   <text x="820" y="278" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#ffffff">80.25%</text>
 
   <!-- 20-Block Pure B&W ASCII Progress Bar (16/20 Filled) -->
@@ -187,7 +173,7 @@
   <rect x="738.9" y="289" width="19" height="10" rx="1" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 2" />
   <rect x="761.6" y="289" width="19" height="10" rx="1" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 2" />
   <rect x="784.3" y="289" width="19" height="10" rx="1" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 2" />
-  <text x="811" y="299" class="mono" font-size="12" font-weight="700" fill="#ffffff">]</text>
+  <text x="820" y="299" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#ffffff">]</text>
 
   <text x="340" y="314" class="mono" font-size="10" fill="#a3a3a3">0.0</text>
   <text x="580" y="314" text-anchor="middle" class="mono" font-size="10" fill="#a3a3a3">2.0</text>
